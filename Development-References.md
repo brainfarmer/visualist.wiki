@@ -1,0 +1,16 @@
+# Development References
+
+[Tracker API](https://www.pivotaltracker.com/help/api#top)
+
+### UI
+HTML Drag/Drop sample, reference: https://github.com/alexisgo/DragNDrop_PlanningBoard
+
+### API Wrappers
+Article: [Writing API Wrappers with Elixir](http://www.slogsdon.com/writing-api-wrappers-with-elixir/)
+
+Elixir HTTP client wrapper: [HTTPoison](https://github.com/edgurgel/httpoison)
+
+Process architecture design: [Elixir Process Architecture or: How I Learned to Stop Worrying and Love to Crash](http://engineering-blog.alphasights.com/how-i-learned-to-stop-worrying-and-learned-to-love-the-crash/?utm_campaign=elixir_radar_13&utm_medium=email&utm_source=RD+Station)
+
+### General articles on Phoenix
+[Build and test a blazing fast JSON API with Phoenix, an Elixir framework](https://robots.thoughtbot.com/testing-a-phoenix-elixir-json-api)
