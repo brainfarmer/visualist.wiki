@@ -5,6 +5,8 @@
 ### UI
 HTML Drag/Drop sample, reference: https://github.com/alexisgo/DragNDrop_PlanningBoard
 
+[Metafizzy's Isotope](http://isotope.metafizzy.co/) is a possible option for creative layout.
+
 ### API Wrappers
 Article: [Writing API Wrappers with Elixir](http://www.slogsdon.com/writing-api-wrappers-with-elixir/)
 
