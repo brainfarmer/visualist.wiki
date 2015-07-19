@@ -16,3 +16,5 @@ Process architecture design: [Elixir Process Architecture or: How I Learned to S
 
 ### General articles on Phoenix
 [Build and test a blazing fast JSON API with Phoenix, an Elixir framework](https://robots.thoughtbot.com/testing-a-phoenix-elixir-json-api)
+
+[Build a blog with Phoenix and Ember](http://maxwellholder.com/blog/build-a-blog-with-phoenix-and-ember)
