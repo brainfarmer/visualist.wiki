@@ -18,6 +18,8 @@ Process architecture design: [Elixir Process Architecture or: How I Learned to S
 
 [Building a Versioned API with Phoenix](https://renatomoya.github.io/2015/05/09/Building-a-versioned-REST-API-with-Phoenix-Framework.html)
 
+[JSON Views in Phoenix](http://blog.rokkincat.com/json-views-in-phoenix/)
+
 ### General articles on Phoenix
 [Build and test a blazing fast JSON API with Phoenix, an Elixir framework](https://robots.thoughtbot.com/testing-a-phoenix-elixir-json-api)
 
