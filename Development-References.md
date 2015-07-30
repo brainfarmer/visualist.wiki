@@ -26,4 +26,6 @@ Process architecture design: [Elixir Process Architecture or: How I Learned to S
 [Build a blog with Phoenix and Ember](http://maxwellholder.com/blog/build-a-blog-with-phoenix-and-ember)
 
 ### Processing JSON in Elixir
-[ExJsx](https://github.com/talentdeficit/exjsx)
+[talentdeficit/ExJsx](https://github.com/talentdeficit/exjsx)
+
+[guedes/exjson](https://github.com/guedes/exjson)
