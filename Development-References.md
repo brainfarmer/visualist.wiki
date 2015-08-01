@@ -29,3 +29,6 @@ Process architecture design: [Elixir Process Architecture or: How I Learned to S
 [talentdeficit/ExJsx](https://github.com/talentdeficit/exjsx)
 
 [guedes/exjson](https://github.com/guedes/exjson)
+
+### Angular References
+Thinkster training/learning courses [Thinkster](https://thinkster.io/)
