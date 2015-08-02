@@ -37,3 +37,5 @@ Thinkster training/learning courses [Thinkster](https://thinkster.io/)
 
 MogoChat slack-ish team chat in Ember/Phoenix [MogoChat Repo](https://github.com/HashNuke/mogo-chat)
 [MogoChat](http://getmogochat.com/)
+
+[Code School Warming Up With Ember JS](https://www.codeschool.com/courses/warming-up-with-ember-js)
