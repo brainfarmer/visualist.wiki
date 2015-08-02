@@ -32,3 +32,8 @@ Process architecture design: [Elixir Process Architecture or: How I Learned to S
 
 ### Angular References
 Thinkster training/learning courses [Thinkster](https://thinkster.io/)
+
+### Ember
+
+MogoChat slack-ish team chat in Ember/Phoenix [MogoChat Repo](https://github.com/HashNuke/mogo-chat)
+[MogoChat](http://getmogochat.com/)
