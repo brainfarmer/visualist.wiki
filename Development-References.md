@@ -31,6 +31,8 @@ Process architecture design: [Elixir Process Architecture or: How I Learned to S
 [guedes/exjson](https://github.com/guedes/exjson)
 
 ### Angular References
+[AngularJS Developer Reference](https://docs.angularjs.org/guide)
+
 Thinkster training/learning courses [Thinkster](https://thinkster.io/)
 
 [W3Schools AngularJS Tutorial](http://www.w3schools.com/angular/)
