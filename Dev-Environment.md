@@ -3,6 +3,8 @@
 ## For Visualist API Dev
 Elixir - ```brew install elixir```
 
+MySQL - ``` brew install mysql```
+
 ## For Visualist-UI Dev
 
 Node - [https://nodejs.org/](https://nodejs.org/), Needed to get NPM package manager for AngularJS development  
