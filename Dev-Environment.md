@@ -3,7 +3,7 @@
 ## For Visualist API Dev
 Elixir - ```brew install elixir```
 
-MySQL - ``` brew install mysql```
+MySql - ``` brew install mysql```
 
 ## For Visualist-UI Dev
 
