@@ -32,6 +32,7 @@ Process architecture design: [Elixir Process Architecture or: How I Learned to S
 
 ### Angular References
 Thinkster training/learning courses [Thinkster](https://thinkster.io/)
+
 [W3Schools AngularJS Tutorial](http://www.w3schools.com/angular/)
 
 ### Ember
