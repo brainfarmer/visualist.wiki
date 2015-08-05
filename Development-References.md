@@ -35,6 +35,8 @@ Thinkster training/learning courses [Thinkster](https://thinkster.io/)
 
 [W3Schools AngularJS Tutorial](http://www.w3schools.com/angular/)
 
+Angular Seed Application used for bootstrapping a new app [angular/angular-seed](https://github.com/angular/angular-seed)
+
 ### Ember
 
 MogoChat slack-ish team chat in Ember/Phoenix [MogoChat Repo](https://github.com/HashNuke/mogo-chat)
