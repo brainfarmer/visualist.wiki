@@ -39,6 +39,11 @@ Thinkster training/learning courses [Thinkster](https://thinkster.io/)
 
 Angular Seed Application used for bootstrapping a new app [angular/angular-seed](https://github.com/angular/angular-seed)
 
+### Angular Themes and Design
+[Angular Material Design](https://material.angularjs.org/latest/#/)
+
+[Google Material Design](http://www.google.com/design)
+
 ### Ember
 
 MogoChat slack-ish team chat in Ember/Phoenix [MogoChat Repo](https://github.com/HashNuke/mogo-chat)
