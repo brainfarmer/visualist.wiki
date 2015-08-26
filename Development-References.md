@@ -39,6 +39,9 @@ Thinkster training/learning courses [Thinkster](https://thinkster.io/)
 
 Angular Seed Application used for bootstrapping a new app [angular/angular-seed](https://github.com/angular/angular-seed)
 
+[Angular Style Guide](https://github.com/johnpapa/angular-styleguide#application-structure)
+
+[Google AngularJS Style Guide](https://google-styleguide.googlecode.com/svn/trunk/angularjs-google-style.html#appstructure)
 ### Angular Themes and Design
 [Angular Material Design](https://material.angularjs.org/latest/#/)
 
