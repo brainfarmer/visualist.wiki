@@ -42,10 +42,14 @@ Angular Seed Application used for bootstrapping a new app [angular/angular-seed]
 [Angular Style Guide](https://github.com/johnpapa/angular-styleguide#application-structure)
 
 [Google AngularJS Style Guide](https://google-styleguide.googlecode.com/svn/trunk/angularjs-google-style.html#appstructure)
-### Angular Themes and Design
+### Material Design
+[Google Material Design](http://www.google.com/design)
+
 [Angular Material Design](https://material.angularjs.org/latest/#/)
 
 [Google Material Design](http://www.google.com/design)
+
+[Material Up (showcase, samples, etc.)](https://www.materialup.com/)
 
 ### Ember
 
