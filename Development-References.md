@@ -51,6 +51,9 @@ Angular Seed Application used for bootstrapping a new app [angular/angular-seed]
 
 [Material Up (showcase, samples, etc.)](https://www.materialup.com/)
 
+#### Sample sites
+[Sync Chef](https://syncchef.com/#/)
+
 ### Ember
 
 MogoChat slack-ish team chat in Ember/Phoenix [MogoChat Repo](https://github.com/HashNuke/mogo-chat)
