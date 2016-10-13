@@ -1,4 +1,4 @@
-## Development Environment Tools needed for AngularJS Development
+## OBSOLETE Development Environment Tools needed for AngularJS Development
 
 ## For Visualist API Dev
 Elixir - ```brew install elixir```
